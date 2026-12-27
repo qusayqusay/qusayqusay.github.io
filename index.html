@@ -3,396 +3,431 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Qasi Ateeyah Husayn Ayad | CV</title>
-<meta name="description" content="CV of Qasi Ateeyah Husayn Ayad (Qusay Karghli): AI graduate, Springer-published author, master's student in cyber security and digital forensics.">
+<title>Qasi Ateeyah Husayn Ayad | AI and Cyber Security Researcher</title>
+<meta name="description" content="Qasi Ateeyah Husayn Ayad: AI and cyber security researcher, master's student in cyber security and digital forensics, and first author of a Springer-published machine learning paper.">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Qasi Ateeyah Husayn Ayad | CV">
-<meta property="og:description" content="AI graduate, Springer-published author and master's student in cyber security and digital forensics, Benghazi, Libya.">
+<meta property="og:title" content="Qasi Ateeyah Husayn Ayad | AI and Cyber Security Researcher">
+<meta property="og:description" content="Defending LLM agents against prompt injection. Springer-published author, ILCICT 2023 award winner, Benghazi, Libya.">
 <meta property="og:url" content="https://qusayqusay.github.io/">
 <meta property="og:image" content="https://qusayqusay.github.io/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#1f1f38">
+<meta name="theme-color" content="#0f1b2d">
 <link rel="icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;border:0;outline:0;box-sizing:border-box;list-style:none;text-decoration:none}
 :root{
- --color-bg:#1f1f38;--color-bg-variant:#2c2c6c;--color-primary:#4db5ff;
- --color-primary-variant:rgba(77,181,255,.4);--color-white:#fff;--color-light:rgba(255,255,255,.6);
- --transition:all 400ms ease;--w-lg:75%;--w-md:86%;--w-sm:90%}
-html{scroll-behavior:smooth;scrollbar-width:none}
-::-webkit-scrollbar{display:none}
-body{font-family:'Poppins',system-ui,sans-serif;background:var(--color-bg) url(assets/bg-texture.png);color:var(--color-white);line-height:1.7}
-.container{width:var(--w-lg);margin:0 auto}
-h1,h2,h3,h4,h5{font-weight:500}
-h1{font-size:2.5rem;line-height:1.25}
-section{margin-top:8rem}
-section>h2,section>h5{text-align:center;color:var(--color-light)}
-section>h2{color:var(--color-primary);margin-bottom:3rem}
-.text-light{color:var(--color-light)}
-a{color:var(--color-primary);transition:var(--transition)}
-a:hover{color:var(--color-white)}
-.btn{width:max-content;display:inline-block;color:var(--color-primary);padding:.75rem 1.2rem;border-radius:.4rem;cursor:pointer;border:1px solid var(--color-primary);transition:var(--transition)}
-.btn:hover{background:var(--color-white);color:var(--color-bg);border-color:transparent}
-.btn-primary{background:var(--color-primary);color:var(--color-bg)}
-img{display:block;width:100%;object-fit:cover}
+ --navy:#0f1b2d;--navy-2:#16263d;--ink:#1c2533;--muted:#5d6b7e;--line:#e3e8ef;
+ --bg:#f6f8fb;--card:#ffffff;--accent:#0e9f8e;--accent-2:#0b7f72;--accent-soft:#e3f5f2;
+ --radius:14px;--shadow:0 1px 2px rgba(15,27,45,.06),0 8px 24px rgba(15,27,45,.06)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px}
+a{color:var(--accent-2);text-decoration:none}
+a:hover{text-decoration:underline}
+img{display:block;max-width:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
 svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
-
-/* header */
-header{min-height:100vh;padding-top:7rem;overflow:hidden}
-.header_container{text-align:center;height:100%;position:relative;min-height:calc(100vh - 7rem)}
-.alias{font-size:.9rem}
-.cta{margin-top:2.5rem;display:flex;gap:1.2rem;justify-content:center;flex-wrap:wrap}
-.header_socials{display:flex;flex-direction:column;align-items:center;gap:.8rem;position:absolute;left:0;bottom:3rem;font-size:1.2rem}
-.header_socials::after{content:'';width:1px;height:2rem;background:var(--color-primary)}
-.me{background:linear-gradient(var(--color-primary),transparent);width:22rem;height:26rem;position:absolute;left:calc(50% - 11rem);margin-top:4rem;border-radius:12rem 12rem 0 0;overflow:hidden;padding:2rem 2rem 0}
-.me img{width:100%;height:100%;object-fit:contain;object-position:bottom}
-.scroll_down{position:absolute;right:-2.3rem;bottom:5rem;transform:rotate(90deg);font-weight:300;font-size:.9rem}
-
-/* nav */
-nav{background:rgba(0,0,0,.3);width:max-content;padding:.7rem 1.7rem;z-index:2;position:fixed;left:50%;transform:translateX(-50%);bottom:2rem;display:flex;gap:.8rem;border-radius:3rem;backdrop-filter:blur(15px);-webkit-backdrop-filter:blur(15px)}
-nav a{background:transparent;padding:.9rem;border-radius:50%;display:flex;color:var(--color-light);font-size:1.1rem}
-nav a:hover{background:rgba(0,0,0,.3)}
-nav a.active{background:var(--color-primary);color:var(--color-bg)}
-
-/* about */
-.about_container{display:grid;grid-template-columns:35% 50%;gap:15%}
-.about_me{width:100%;aspect-ratio:1/1;border-radius:2rem;background:linear-gradient(45deg,transparent,var(--color-primary),transparent);display:grid;place-items:center}
-.about_me-image{border-radius:2rem;overflow:hidden;transform:rotate(10deg);transition:var(--transition)}
-.about_me-image img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:center 30%}
-.about_me-image:hover{transform:rotate(0)}
-.about_cards{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
-.about_card{background:var(--color-bg-variant);border:1px solid transparent;border-radius:1rem;padding:2rem 1rem;text-align:center;transition:var(--transition)}
-.about_card:hover{background:transparent;border-color:var(--color-bg-variant)}
-.about_icon{color:var(--color-primary);font-size:1.4rem;margin:0 auto 1rem}
-.about_card h5{font-size:.95rem}
-.about_card small{font-size:.75rem;color:var(--color-light)}
-.about_content p{margin:2rem 0 2.6rem;color:var(--color-light)}
-
-/* cards (education / experience / training) */
-.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem}
-.card{background:var(--color-bg-variant);border-radius:0 0 2rem 2rem;border:1px solid var(--color-primary);transition:var(--transition)}
-.card:hover{background:transparent;border-color:var(--color-bg-variant)}
-.card_head{background:var(--color-primary);padding:1.3rem;border-radius:0 0 2rem 2rem;box-shadow:0 2rem 1rem rgba(0,0,0,.1)}
-.card_head h3{color:var(--color-bg);font-size:1rem;text-align:center}
-.card_head p{color:var(--color-bg);font-size:.8rem;text-align:center;opacity:.85}
-.card_list{padding:2rem}
-.card_list li{display:flex;gap:1rem;margin-bottom:.8rem;font-size:.9rem}
-.card_list li svg{color:var(--color-primary);margin-top:.35rem}
-
-/* skills */
-.skills_container{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
-.skills_container>div{background:var(--color-bg-variant);padding:2.4rem 3rem;border-radius:2rem;border:1px solid transparent;transition:var(--transition)}
-.skills_container>div:hover{background:transparent;border-color:var(--color-bg-variant)}
-.skills_container h3{text-align:center;margin-bottom:2rem;color:var(--color-primary)}
-.skills_content{display:grid;grid-template-columns:1fr 1fr;row-gap:1.5rem;column-gap:1rem}
-.skill{display:flex;gap:.6rem}
-.skill svg{color:var(--color-primary);margin-top:.4rem}
-.skill h4{font-size:.95rem;line-height:1.4}
-.skill small{color:var(--color-light)}
-
-/* publication */
-.pub_container{display:grid;grid-template-columns:repeat(2,1fr);gap:2.5rem}
-.pub_item{background:var(--color-bg-variant);padding:2rem;border-radius:2rem;border:1px solid transparent;transition:var(--transition);display:flex;flex-direction:column}
-.pub_item:hover{background:transparent;border-color:var(--color-bg-variant)}
-.pub_item h3{margin-bottom:1rem;font-size:1.05rem;line-height:1.5}
-.pub_item p{color:var(--color-light);font-size:.9rem;margin-bottom:1.5rem;flex:1}
-.pub_cta{display:flex;gap:1rem;flex-wrap:wrap}
-.badge{display:inline-block;background:var(--color-primary-variant);color:var(--color-white);font-size:.75rem;padding:.2rem .8rem;border-radius:1rem;margin-bottom:1rem;width:max-content}
-
-/* awards */
-.awards_list{max-width:820px;margin:0 auto}
-.awards_list li{display:flex;gap:1rem;background:var(--color-bg-variant);border-radius:1rem;padding:1.2rem 1.5rem;margin-bottom:1rem}
-.awards_list li svg{color:var(--color-primary);font-size:1.4rem;margin-top:.2rem}
-.awards_list small{color:var(--color-light)}
-
-/* contact */
-.container.contact_container{width:58%;display:grid;grid-template-columns:30% 58%;gap:12%}
-.contact_options{display:flex;flex-direction:column;gap:1.2rem}
-.contact_option{background:var(--color-bg-variant);padding:1.2rem;border-radius:1.2rem;text-align:center;border:1px solid transparent;transition:var(--transition);word-break:break-word}
-.contact_option:hover{background:transparent;border-color:var(--color-bg-variant)}
-.contact_option-icon{font-size:1.5rem;margin:0 auto .5rem;color:var(--color-primary)}
-.contact_option h5{color:var(--color-light);font-size:.8rem}
-.contact_option a{margin-top:.7rem;display:inline-block;font-size:.8rem}
-form{display:flex;flex-direction:column;gap:1.2rem}
-input,textarea{width:100%;padding:1.5rem;border-radius:.5rem;background:transparent;border:2px solid var(--color-bg-variant);resize:none;color:var(--color-white);font:inherit}
-input::placeholder,textarea::placeholder{color:var(--color-light)}
-button.btn{font:inherit}
-
-/* footer */
-footer{background:var(--color-primary);padding:3rem 1rem 7rem;text-align:center;font-size:.9rem;margin-top:7rem}
-footer a{color:var(--color-bg)}
-.footer_logo{font-size:2rem;font-weight:500;margin-bottom:2rem;display:inline-block}
-.permalinks{display:flex;flex-wrap:wrap;justify-content:center;gap:2rem;margin:0 auto 3rem}
-.footer_socials{display:flex;justify-content:center;gap:1rem;margin-bottom:3rem}
-.footer_socials a{background:var(--color-bg);color:var(--color-white);padding:.8rem;border-radius:.7rem;display:flex;border:1px solid transparent;font-size:1.1rem}
-.footer_socials a:hover{background:transparent;color:var(--color-bg);border-color:var(--color-bg)}
-.footer_copyright{color:var(--color-bg)}
-
-@media (max-width:1024px){
- .container{width:var(--w-md)}
- section{margin-top:6rem}
- .about_container{grid-template-columns:1fr;gap:0}
- .about_me{width:50%;margin:2rem auto 4rem}
- .about_content p{margin:1rem 0 1.5rem}
- .skills_container,.cards,.pub_container{grid-template-columns:1fr}
- .skills_container>div{width:90%;margin:auto;padding:2rem}
- .container.contact_container{grid-template-columns:1fr;gap:2rem;width:var(--w-md)}
+.topbar{position:sticky;top:0;z-index:20;background:rgba(15,27,45,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.brand{color:#fff;font-weight:700;letter-spacing:.02em;white-space:nowrap}
+.brand span{color:#3fd1bf}
+.menu{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.menu::-webkit-scrollbar{display:none}
+.menu a{color:#c7d2e0;font-size:.9rem;padding:8px 12px;border-radius:8px;white-space:nowrap}
+.menu a:hover,.menu a.active{color:#fff;background:rgba(255,255,255,.08);text-decoration:none}
+.hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 60%,#123a44 100%);color:#fff;padding:72px 0 88px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.35fr .9fr;gap:48px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#3fd1bf;background:rgba(14,159,142,.16);padding:6px 12px;border-radius:999px}
+.hero h1{font-size:clamp(2rem,4.6vw,3.1rem);line-height:1.12;margin:18px 0 6px;font-weight:700;letter-spacing:-.01em}
+.alias{color:#a9b8cc;font-size:.95rem;margin-bottom:18px}
+.headline{font-size:clamp(1.05rem,2vw,1.25rem);color:#dfe7f1;max-width:36em;font-weight:500}
+.headline b{color:#fff}
+.hero .lead{color:#bfcbdb;margin-top:14px;max-width:38em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:10px;font-weight:600;font-size:.95rem;border:1px solid transparent;transition:transform .15s,background .15s,border-color .15s;cursor:pointer;font-family:inherit}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn-primary{background:var(--accent-2);color:#fff}
+.btn-primary:hover{background:#09695f}
+.btn-ghost{border-color:rgba(255,255,255,.35);color:#fff}
+.btn-ghost:hover{border-color:#fff}
+.btn-line{border-color:var(--line);color:var(--ink);background:#fff}
+.btn-line:hover{border-color:var(--accent)}
+.contact-row{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;font-size:.9rem;color:#bfcbdb}
+.contact-row a,.contact-row span{color:#dfe7f1;display:inline-flex;align-items:center;gap:7px}
+.portrait{position:relative;justify-self:center;width:min(340px,80vw);aspect-ratio:4/5}
+.portrait::before{content:"";position:absolute;inset:8% -6% -6% 8%;border:2px solid rgba(14,159,142,.55);border-radius:24px}
+.portrait img{position:relative;width:100%;height:100%;object-fit:cover;object-position:center 25%;border-radius:24px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.stats{margin-top:-44px;position:relative;z-index:2}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;border:1px solid var(--line)}
+.stat b{display:block;font-size:1.45rem;color:var(--navy);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--muted)}
+section{padding:72px 0 8px}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:28px}
+.sec-head h2{font-size:1.65rem;color:var(--navy);letter-spacing:-.01em}
+.sec-head p{color:var(--muted);font-size:.95rem}
+.sec-head::after{content:"";flex:1;height:1px;background:var(--line);align-self:center}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:26px}
+.about{display:grid;grid-template-columns:1.6fr 1fr;gap:20px}
+.about p{color:#33404f}
+.about p+p{margin-top:12px}
+.focus h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:12px}
+.focus ul{list-style:none}
+.focus li{display:flex;gap:10px;margin-bottom:10px;font-size:.95rem}
+.focus li svg{color:var(--accent);margin-top:5px}
+.timeline{display:grid;gap:18px}
+.tl{display:grid;grid-template-columns:200px 1fr;gap:24px}
+.tl-date{color:var(--muted);font-size:.88rem;font-weight:500;padding-top:28px}
+.tl h3{font-size:1.08rem;color:var(--navy)}
+.tl .org{color:var(--muted);font-size:.92rem;margin:2px 0 12px}
+.tl ul{padding-left:18px}
+.tl li{margin:5px 0;color:#33404f}
+.tag{display:inline-block;font-size:.75rem;font-weight:600;color:#08675d;background:var(--accent-soft);padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.tag.gold{color:#7a560f;background:#f7efdc}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.chip{font-size:.8rem;background:#eef2f7;color:#3b4859;padding:4px 10px;border-radius:999px}
+.research{display:grid;grid-template-columns:1.2fr 1fr;gap:20px}
+.research h3{font-size:1.12rem;color:var(--navy);line-height:1.4;margin-bottom:8px}
+.research .cite{color:var(--muted);font-size:.92rem;margin-bottom:14px}
+.research .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.research .card{display:flex;flex-direction:column}
+.certs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.cert{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
+.cert button{border:0;padding:0;background:#eef2f7;cursor:zoom-in;display:block;width:100%}
+.cert button img{width:100%;height:auto;aspect-ratio:1.41/1;object-fit:cover}
+.cert .body{padding:16px 18px 18px}
+.cert h3{font-size:.98rem;color:var(--navy);line-height:1.4}
+.cert p{font-size:.85rem;color:var(--muted);margin-top:4px}
+.cert-list{margin-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.cert-list .card{padding:20px 22px}
+.cert-list h3{font-size:.98rem;color:var(--navy)}
+.cert-list p{font-size:.88rem;color:var(--muted);margin-top:4px}
+.note{font-size:.85rem;color:var(--muted);margin-top:16px}
+dialog{border:0;border-radius:14px;padding:0;max-width:min(1100px,94vw);background:#000;box-shadow:0 30px 80px rgba(0,0,0,.5);margin:auto}
+dialog::backdrop{background:rgba(8,14,24,.8)}
+dialog img{max-height:82vh;width:auto;margin:auto}
+dialog .cap{background:#fff;color:var(--ink);padding:12px 16px;font-size:.9rem;display:flex;justify-content:space-between;gap:12px;align-items:center}
+dialog .cap button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 12px;cursor:pointer;font:inherit}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.skills h3{font-size:1rem;color:var(--navy);margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.skills h3 svg{color:var(--accent);font-size:1.2rem}
+.skill{padding:10px 0;border-top:1px solid var(--line)}
+.skill:first-of-type{border-top:0;padding-top:0}
+.skill b{display:block;font-size:.95rem;font-weight:600}
+.skill span{font-size:.85rem;color:var(--muted)}
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:20px}
+.contact .item{display:flex;gap:14px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+.contact .item:first-of-type{border-top:0}
+.contact .ic{width:42px;height:42px;border-radius:10px;background:var(--accent-soft);color:#08675d;display:grid;place-items:center;font-size:1.15rem;flex:none}
+.contact .item small{display:block;color:var(--muted);font-size:.8rem}
+form{display:grid;gap:12px}
+label{font-size:.85rem;font-weight:500;color:#33404f}
+input,textarea{width:100%;font:inherit;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:#fbfcfe;color:var(--ink);margin-top:4px}
+input:focus,textarea:focus{outline:2px solid var(--accent-soft);border-color:var(--accent)}
+textarea{resize:vertical;min-height:130px}
+footer{margin-top:80px;background:var(--navy);color:#a9b8cc;padding:34px 0;font-size:.88rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:#dfe7f1}
+@media (max-width:900px){
+ .hero .wrap{grid-template-columns:1fr;gap:40px}
+ .portrait{order:-1;width:min(260px,70vw)}
+ .hero{padding:48px 0 80px}
+ .stats .wrap{grid-template-columns:1fr 1fr}
+ .about,.research,.contact{grid-template-columns:1fr}
+ .certs{grid-template-columns:1fr 1fr}
+ .skills{grid-template-columns:1fr}
+ .tl{grid-template-columns:1fr;gap:0}
+ .tl-date{padding:0 0 6px}
+ .sec-head{flex-wrap:wrap}
+ .sec-head::after{display:none}
 }
-@media (max-width:600px){
- .container{width:var(--w-sm)}
- h1{font-size:2rem}
- section>h2{margin-bottom:2rem}
- header{padding-top:5rem}
- .header_container{min-height:auto;padding-bottom:30rem}
- .header_socials,.scroll_down{display:none}
- .me{width:18rem;height:22rem;left:calc(50% - 9rem)}
- .about_me{width:70%;margin:0 auto 3rem}
- .about_cards{grid-template-columns:1fr 1fr;gap:1rem}
- .about_content{text-align:center}
- .skills_container>div{width:100%;padding:2rem 1rem}
- .skills_content{grid-template-columns:1fr}
- .container.contact_container{width:var(--w-sm)}
- .permalinks{flex-direction:column;gap:1.2rem}
- nav{padding:.5rem 1rem;gap:.3rem}
- nav a{padding:.75rem}
+@media (max-width:560px){
+ .wrap{padding:0 16px}
+ .certs,.cert-list{grid-template-columns:1fr}
+ .card{padding:20px}
+ .brand{display:none}
+ .menu a{padding:8px 9px;font-size:.85rem}
 }
 @media print{
- body{background:#fff;color:#000;font-size:10.5pt}
- nav,.cta,.header_socials,.scroll_down,.me,.about_me,.footer_socials,.permalinks,.pub_cta{display:none!important}
- header{min-height:0;padding:0}.header_container{min-height:0;text-align:left}
- section{margin-top:1.2rem}section>h5{display:none}
- section>h2{color:#000;text-align:left;margin-bottom:.5rem;border-bottom:1px solid #999}
- .container{width:100%}
- .about_container,.cards,.skills_container,.pub_container,.contact_container{display:block;width:100%!important}
- form{display:none}
- .about_card,.card,.skills_container>div,.pub_item,.awards_list li,.contact_option{background:none;border:none;padding:.2rem 0;border-radius:0;color:#000;text-align:left}
- .about_cards{display:flex;gap:1rem}
- .card_head{background:none;box-shadow:none;padding:0}.card_head h3,.card_head p{color:#000;text-align:left}
- .card_list{padding:.3rem 0}
- .text-light,.about_content p,.pub_item p,.skill small,.awards_list small,.contact_option h5,.about_card small{color:#333}
- a{color:#000}footer{background:none;padding:0;margin-top:1rem}.footer_copyright{color:#333}
- .card,.pub_item,.awards_list li{break-inside:avoid}
+ @page{margin:14mm}
+ body{background:#fff;font-size:10pt}
+ .topbar,.cta,.portrait,form,.certs,dialog,.btns,footer{display:none!important}
+ .hero{background:none;color:#000;padding:0}
+ .hero .wrap{display:block}
+ .hero h1,.headline,.headline b{color:#000}
+ .alias,.hero .lead,.contact-row,.contact-row a,.contact-row span{color:#333}
+ .stats{margin:10px 0}.stat{box-shadow:none;padding:8px}
+ section{padding:14px 0 0}
+ .card,.stat,.cert{box-shadow:none;break-inside:avoid}
+ .tl{break-inside:avoid}
+ a{color:#000}
 }
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
- <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></symbol>
- <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></symbol>
- <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 21.5V4.5"/></symbol>
- <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></symbol>
- <symbol id="i-msg" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
- <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M8.2 13.2 7 22l5-3 5 3-1.2-8.8"/></symbol>
- <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5z"/><path d="M6 12v5c3 2.5 9 2.5 12 0v-5"/></symbol>
- <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></symbol>
- <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
- <symbol id="i-badge" viewBox="0 0 24 24"><path d="M12 2 4 6v6c0 5 3.4 9.3 8 10 4.6-.7 8-5 8-10V6z"/><path d="m9 12 2 2 4-4"/></symbol>
  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
  <symbol id="i-gh" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3.1-.4 6.4-1.5 6.4-6.9a5.4 5.4 0 0 0-1.5-3.7 5 5 0 0 0-.1-3.8s-1.2-.3-3.9 1.5a13.4 13.4 0 0 0-7 0C6.3 1.8 5.1 2.1 5.1 2.1a5 5 0 0 0-.1 3.8A5.4 5.4 0 0 0 3.5 9.6c0 5.4 3.3 6.5 6.4 6.9a3.4 3.4 0 0 0-.9 2.6V22"/></symbol>
- <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></symbol>
+ <symbol id="i-down" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
+ <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 21.5V4.5"/></symbol>
+ <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+ <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2 4 6v6c0 5 3.4 9.3 8 10 4.6-.7 8-5 8-10V6z"/></symbol>
+ <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></symbol>
+ <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></symbol>
+ <symbol id="i-ext" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></symbol>
 </svg>
 
-<header id="home">
- <div class="container header_container">
-  <h5>Hello, I'm</h5>
-  <h1>Qasi Ateeyah Husayn Ayad</h1>
-  <p class="alias text-light">Publishes as Qusay Karghli</p>
-  <h5 class="text-light">AI Graduate &middot; Master's Student in Cyber Security and Digital Forensics</h5>
-  <div class="cta">
-   <a href="Qasi_Ayad_CV.pdf" download class="btn">Download CV</a>
-   <a href="#contact" class="btn btn-primary">Let's Talk</a>
-  </div>
-  <div class="header_socials">
-   <a href="https://github.com/qusayqusay" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i"><use href="#i-gh"/></svg></a>
-   <a href="https://doi.org/10.1007/978-3-031-62624-1_21" target="_blank" rel="noopener" aria-label="Springer publication"><svg class="i"><use href="#i-file"/></svg></a>
-  </div>
-  <div class="me"><img src="assets/me.webp" alt="Qasi Ayad" width="408" height="612"></div>
-  <a href="#about" class="scroll_down">Scroll Down</a>
+<header class="topbar">
+ <div class="wrap">
+  <a href="#top" class="brand">Qasi <span>Ayad</span></a>
+  <nav class="menu" aria-label="Sections">
+   <a href="#about">About</a><a href="#education">Education</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#certificates">Certificates</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+  </nav>
  </div>
 </header>
 
-<nav aria-label="Sections">
- <a href="#home" class="active" aria-label="Home"><svg class="i"><use href="#i-home"/></svg></a>
- <a href="#about" aria-label="About"><svg class="i"><use href="#i-user"/></svg></a>
- <a href="#education" aria-label="Education and experience"><svg class="i"><use href="#i-book"/></svg></a>
- <a href="#skills" aria-label="Skills"><svg class="i"><use href="#i-code"/></svg></a>
- <a href="#contact" aria-label="Contact"><svg class="i"><use href="#i-msg"/></svg></a>
-</nav>
-
-<main>
-<section id="about">
- <h5>Get To Know</h5>
- <h2>About Me</h2>
- <div class="container about_container">
-  <div class="about_me"><div class="about_me-image"><img src="assets/about_me.webp" alt="Qasi Ayad" width="600" height="900" loading="lazy"></div></div>
-  <div class="about_content">
-   <div class="about_cards">
-    <article class="about_card"><svg class="i about_icon"><use href="#i-cap"/></svg><h5>Bachelor</h5><small>88.6%, Excellent</small></article>
-    <article class="about_card"><svg class="i about_icon"><use href="#i-file"/></svg><h5>Publication</h5><small>Springer, 2024</small></article>
-    <article class="about_card"><svg class="i about_icon"><use href="#i-award"/></svg><h5>Award</h5><small>2nd Best Paper, ILCICT 2023</small></article>
+<main id="top">
+<div class="hero">
+ <div class="wrap">
+  <div>
+   <span class="eyebrow">AI &amp; Cyber Security</span>
+   <h1>Qasi Ateeyah Husayn Ayad</h1>
+   <p class="alias">Published under the name Qusay Karghli</p>
+   <p class="headline"><b>AI and Cyber Security Researcher</b> | Defending LLM Agents Against Prompt Injection</p>
+   <p class="lead">Master's student in Cyber Security and Digital Forensics, first author of a Springer-published machine learning paper, and winner of the Second Best Scientific Paper award at ILCICT 2023.</p>
+   <div class="cta">
+    <a href="Qasi_Ayad_CV.pdf" class="btn btn-primary" download><svg class="i"><use href="#i-down"/></svg>Download CV (PDF)</a>
+    <a href="https://doi.org/10.1007/978-3-031-62624-1_21" class="btn btn-ghost" target="_blank" rel="noopener"><svg class="i"><use href="#i-book"/></svg>Springer publication</a>
    </div>
-   <p>Artificial intelligence graduate (Technical Bachelor in Computing, AI specialization, 88.6%, grade Excellent) and first author of a Springer-published machine learning paper that won Second Best Scientific Paper at ILCICT 2023. Now a master's student in cyber security and digital forensics, researching defenses that protect AI agents from prompt-injection attacks. Applying for a master's degree in artificial intelligence and computer engineering to build research skills that can serve healthcare, education and transportation in Libya.</p>
-   <a href="#contact" class="btn btn-primary">Let's Talk</a>
+   <div class="contact-row">
+    <span><svg class="i"><use href="#i-pin"/></svg>Benghazi, Libya</span>
+    <a href="mailto:qusay1201129@gmail.com"><svg class="i"><use href="#i-mail"/></svg>qusay1201129@gmail.com</a>
+    <a href="https://wa.me/218945102551" target="_blank" rel="noopener"><svg class="i"><use href="#i-phone"/></svg>+218 94 510 2551</a>
+    <a href="https://github.com/qusayqusay" target="_blank" rel="noopener"><svg class="i"><use href="#i-gh"/></svg>qusayqusay</a>
+   </div>
+  </div>
+  <div class="portrait"><img src="assets/about_me.webp" alt="Portrait of Qasi Ateeyah Husayn Ayad" width="600" height="900"></div>
+ </div>
+</div>
+
+<div class="stats">
+ <div class="wrap">
+  <div class="stat"><b>88.6%</b><span>Bachelor's average, grade Excellent</span></div>
+  <div class="stat"><b>Springer</b><span>First-author paper, 2024</span></div>
+  <div class="stat"><b>2nd Best Paper</b><span>ILCICT 2023, Tripoli</span></div>
+  <div class="stat"><b>95.14%</b><span>Final semester average</span></div>
+ </div>
+</div>
+
+<section id="about">
+ <div class="wrap">
+  <div class="sec-head"><h2>About</h2><p>Profile and research focus</p></div>
+  <div class="about">
+   <div class="card">
+    <p>I am an artificial intelligence graduate (Technical Bachelor in Computing, AI specialization, 88.6%, grade Excellent) and the first author of a Springer-published machine learning paper that won Second Best Scientific Paper at ILCICT 2023.</p>
+    <p>I am now a master's student in Cyber Security and Digital Forensics. My research proposal, RA-PALADIN, builds a risk-adaptive defense that protects AI agents from prompt-injection attacks.</p>
+    <p>I am seeking a fully funded graduate scholarship to deepen my research in artificial intelligence and computer engineering, and to build skills that can serve healthcare, education and transportation in Libya.</p>
+   </div>
+   <div class="card focus">
+    <h3>Research focus</h3>
+    <ul>
+     <li><svg class="i"><use href="#i-check"/></svg>Security of LLM agents and prompt-injection defense</li>
+     <li><svg class="i"><use href="#i-check"/></svg>Machine learning for healthcare prediction</li>
+     <li><svg class="i"><use href="#i-check"/></svg>Computer vision and deep learning</li>
+     <li><svg class="i"><use href="#i-check"/></svg>Cryptography and secure communications</li>
+    </ul>
+   </div>
   </div>
  </div>
 </section>
 
 <section id="education">
- <h5>My Journey</h5>
- <h2>Education &amp; Experience</h2>
- <div class="container cards">
-  <article class="card">
-   <div class="card_head"><h3>Master's in Cyber Security and Digital Forensics</h3><p>Graduate School of Security and Legal Sciences, Ministry of Interior, Benghazi &middot; Fall 2026 to present</p></div>
-   <ul class="card_list">
-    <li><svg class="i"><use href="#i-check"/></svg><span>Research proposal: RA-PALADIN, a risk-adaptive defense against prompt-injection attacks on LLM agents, built in Python and evaluated on the AgentDojo benchmark. Supervisor: Ibrahim Ashlibek.</span></li>
-    <li><svg class="i"><use href="#i-check"/></svg><span>First-semester courses: Fundamentals of Cyber Security and Cybercrime; Criminal Law; Information Systems Security Management; Cryptography and Secure Communications.</span></li>
-   </ul>
-  </article>
-  <article class="card">
-   <div class="card_head"><h3>Technical Bachelor in Computing, AI specialization</h3><p>College of Computer Technology, Benghazi (Ministry of Technical and Vocational Education) &middot; Spring 2020 to Fall 2023/24</p></div>
-   <ul class="card_list">
-    <li><svg class="i"><use href="#i-check"/></svg><span>Cumulative average 88.6%, overall grade Excellent, across 137 credit units; final semester average 95.14%.</span></li>
-    <li><svg class="i"><use href="#i-check"/></svg><span>Graduation Project II: 99/100; Graduation Project I: 95/100; Internship: 90/100.</span></li>
-    <li><svg class="i"><use href="#i-check"/></svg><span>Highest AI grades: Mobile Application Programming 100, Computer Vision 96, Soft Computing 96, Deep Learning 95, Machine Learning 94, Image Processing 94, Cyber Security 94.</span></li>
-   </ul>
-  </article>
-  <article class="card">
-   <div class="card_head"><h3>HR Officer</h3><p>G&eacute;ant, Senwan Holding Group, Libya &middot; 2025</p></div>
-   <ul class="card_list">
-    <li><svg class="i"><use href="#i-check"/></svg><span>Trained staff over a 5-month placement in the competencies, skills and behaviours their roles require.</span></li>
-    <li><svg class="i"><use href="#i-check"/></svg><span>Named Employee of the Month in July 2025.</span></li>
-   </ul>
-  </article>
-  <article class="card">
-   <div class="card_head"><h3>Computer Technician (Supervisor)</h3><p>Greater Benghazi Directorate, Benghazi &middot; From November 2024</p></div>
-   <ul class="card_list">
-    <li><svg class="i"><use href="#i-check"/></svg><span>Managed the directorate's employee data system for Benghazi.</span></li>
-   </ul>
-  </article>
+ <div class="wrap">
+  <div class="sec-head"><h2>Education</h2></div>
+  <div class="timeline">
+   <div class="tl">
+    <div class="tl-date">Fall 2026 to present</div>
+    <div class="card">
+     <span class="tag">In progress</span>
+     <h3>Master's in Cyber Security and Digital Forensics</h3>
+     <p class="org">Graduate School of Security and Legal Sciences, Ministry of Interior, Benghazi, Libya</p>
+     <ul>
+      <li>Research proposal: RA-PALADIN, a risk-adaptive defense against prompt-injection attacks on LLM agents, built in Python and evaluated on the AgentDojo benchmark. Supervisor: Ibrahim Ashlibek.</li>
+     </ul>
+     <div class="chips"><span class="chip">Fundamentals of Cyber Security and Cybercrime</span><span class="chip">Criminal Law</span><span class="chip">Information Systems Security Management</span><span class="chip">Cryptography and Secure Communications</span></div>
+    </div>
+   </div>
+   <div class="tl">
+    <div class="tl-date">Spring 2020 to Fall 2023/24</div>
+    <div class="card">
+     <span class="tag gold">Grade: Excellent</span>
+     <h3>Technical Bachelor in Computing, Artificial Intelligence specialization</h3>
+     <p class="org">Computer Technologies Department, College of Computer Technology, Benghazi (Ministry of Technical and Vocational Education), Libya</p>
+     <ul>
+      <li>Cumulative average 88.6% across 137 credit units; final semester average 95.14%.</li>
+      <li>Graduation Project II: 99/100; Graduation Project I: 95/100; Internship: 90/100.</li>
+      <li>Highest AI grades: Mobile Application Programming 100, Computer Vision 96, Soft Computing 96, Deep Learning 95, Machine Learning 94, Image Processing 94, Cyber Security 94.</li>
+     </ul>
+     <div class="chips"><span class="chip">Machine Learning</span><span class="chip">Deep Learning</span><span class="chip">Computer Vision</span><span class="chip">Data Mining</span><span class="chip">Agent-Based Systems</span><span class="chip">Information Retrieval</span><span class="chip">Biometrics Systems</span><span class="chip">Robotics</span><span class="chip">Research Methods</span><span class="chip">Data Structures and Algorithms</span><span class="chip">Linear Algebra</span><span class="chip">Probability and Statistics</span></div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="research">
+ <div class="wrap">
+  <div class="sec-head"><h2>Research &amp; Publication</h2></div>
+  <div class="research">
+   <article class="card">
+    <span class="tag">Springer &middot; CCIS &middot; 2024</span>
+    <h3>Enhancing a System for Predicting Diabetes Utilizing Conventional Machine Learning Approaches</h3>
+    <p class="cite">Karghli, Q., Abdo, A. A., Mohamed, A. A., and Banini, F. (2024). In <i>Information and Communications Technologies (ILCICT 2023)</i>, Communications in Computer and Information Science, pp. 257&ndash;268. Springer Nature Switzerland.</p>
+    <p class="cite">First author. Second Best Scientific Paper Award, ILCICT 2023, Tripoli.</p>
+    <div class="btns">
+     <a href="https://link.springer.com/chapter/10.1007/978-3-031-62624-1_21" class="btn btn-primary" target="_blank" rel="noopener"><svg class="i"><use href="#i-ext"/></svg>Read on Springer</a>
+     <a href="https://doi.org/10.1007/978-3-031-62624-1_21" class="btn btn-line" target="_blank" rel="noopener">DOI: 10.1007/978-3-031-62624-1_21</a>
+    </div>
+   </article>
+   <article class="card">
+    <span class="tag">Master's research &middot; In progress</span>
+    <h3>RA-PALADIN: Risk-Adaptive Defense Against Prompt-Injection Attacks on LLM Agents</h3>
+    <p class="cite">A risk-adaptive defense against prompt-injection attacks on LLM agents, built in Python and evaluated on the AgentDojo benchmark. Graduate School of Security and Legal Sciences; supervisor: Ibrahim Ashlibek.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="experience">
+ <div class="wrap">
+  <div class="sec-head"><h2>Experience</h2></div>
+  <div class="timeline">
+   <div class="tl">
+    <div class="tl-date">2025</div>
+    <div class="card">
+     <h3>HR Officer</h3>
+     <p class="org">G&eacute;ant, Senwan Holding Group, Libya</p>
+     <ul>
+      <li>Trained staff over a 5-month placement in the competencies, skills and behaviours their roles require.</li>
+      <li>Named Employee of the Month in July 2025.</li>
+     </ul>
+    </div>
+   </div>
+   <div class="tl">
+    <div class="tl-date">From November 2024</div>
+    <div class="card">
+     <h3>Computer Technician (Supervisor)</h3>
+     <p class="org">Greater Benghazi Directorate, Benghazi, Libya</p>
+     <ul>
+      <li>Managed the directorate's employee data system for Benghazi.</li>
+     </ul>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="certificates">
+ <div class="wrap">
+  <div class="sec-head"><h2>Certificates &amp; Awards</h2><p>Tap a certificate to see the original</p></div>
+  <div class="certs">
+   <article class="cert"><button type="button" data-full="assets/certs/ilcict-2023-award.webp" data-cap="Second Best Scientific Paper Award, ILCICT 2023"><img src="assets/certs/ilcict-2023-award-thumb.webp" alt="ILCICT 2023 Second Best Scientific Paper Award certificate" width="520" height="370" loading="lazy"></button><div class="body"><span class="tag gold">Award</span><h3>Second Best Scientific Paper Award</h3><p>2nd International Libyan Conference on Information and Communications Technologies (ILCICT 2023), Corinthia Hotel, Tripoli, 4&ndash;6 September 2023</p></div></article>
+   <article class="cert"><button type="button" data-full="assets/certs/employee-of-the-month-2025.webp" data-cap="Employee of the Month, G&eacute;ant, Senwan Holding Group"><img src="assets/certs/employee-of-the-month-2025-thumb.webp" alt="Employee of the Month certificate from G&eacute;ant" width="520" height="371" loading="lazy"></button><div class="body"><span class="tag gold">Award</span><h3>Employee of the Month</h3><p>G&eacute;ant, Senwan Holding Group, July 2025</p></div></article>
+   <article class="cert"><button type="button" data-full="assets/certs/lcti-2024-appreciation.webp" data-cap="Certificate of appreciation, LCTI-2024"><img src="assets/certs/lcti-2024-appreciation-thumb.webp" alt="LCTI-2024 certificate of appreciation" width="520" height="368" loading="lazy"></button><div class="body"><span class="tag">Appreciation</span><h3>First Scientific Conference on Technology and Innovation (LCTI-2024)</h3><p>Distinguished participation, College of Computer Technology, Benghazi, June 2024</p></div></article>
+   <article class="cert"><button type="button" data-full="assets/certs/cefe-entrepreneurship.webp" data-cap="Inclusive Entrepreneurship Business Training, CEFE Academy"><img src="assets/certs/cefe-entrepreneurship-thumb.webp" alt="CEFE Academy certificate of achievement" width="520" height="368" loading="lazy"></button><div class="body"><span class="tag">Training</span><h3>Inclusive Entrepreneurship Business Training</h3><p>60 hours, CEFE Academy (INEO Global); developed and presented a business plan</p></div></article>
+   <article class="cert"><button type="button" data-full="assets/certs/ai-marketing-2024.webp" data-cap="Artificial Intelligence Marketing, AlQadasiBiz"><img src="assets/certs/ai-marketing-2024-thumb.webp" alt="Artificial Intelligence Marketing certificate of attendance" width="520" height="368" loading="lazy"></button><div class="body"><span class="tag">Training</span><h3>Artificial Intelligence Marketing</h3><p>AlQadasiBiz for Business and Marketing Solutions, online course, 11 November 2024</p></div></article>
+   <article class="cert"><button type="button" data-full="assets/certs/distinctive-ideas-2022.webp" data-cap="Certificate of appreciation, Distinctive Ideas"><img src="assets/certs/distinctive-ideas-2022-thumb.webp" alt="Distinctive Ideas certificate of appreciation" width="520" height="372" loading="lazy"></button><div class="body"><span class="tag">Appreciation</span><h3>Distinctive Ideas scientific activity</h3><p>College of Computer Technology, Benghazi, 19 December 2022</p></div></article>
+   <article class="cert"><button type="button" data-full="assets/certs/programming-competition-2022.webp" data-cap="Certificate of appreciation, Benghazi Programming Competition 2022"><img src="assets/certs/programming-competition-2022-thumb.webp" alt="Benghazi Programming Competition 2022 certificate" width="520" height="372" loading="lazy"></button><div class="body"><span class="tag">Appreciation</span><h3>Benghazi Programming Competition 2022</h3><p>Faculty of Information Technology, Libyan International Medical University, 5&ndash;6 March 2022</p></div></article>
+  </div>
+  <div class="cert-list">
+   <div class="card"><span class="tag gold">Degree</span><h3>Graduation Certificate, Technical Bachelor in Computing (AI)</h3><p>College of Computer Technology, Benghazi, issued 11 June 2024. Cumulative average 88.6%, grade Excellent. Original available on request.</p></div>
+   <div class="card"><span class="tag">Online courses</span><h3>Edraak</h3><p>Robo Maker; Introduction to Artificial Intelligence; Data Science and Machine Learning (2026).</p></div>
+  </div>
+  <p class="note">All certificates belong to Qasi Ateeyah Husayn Ayad. Some show other spellings of the same name, such as Qusay Karghli, Qusay Alkaraghuli or Qsai Attiya.</p>
  </div>
 </section>
 
 <section id="skills">
- <h5>What Skills I Have</h5>
- <h2>Technical Skills</h2>
- <div class="container skills_container">
-  <div>
-   <h3>AI and Data</h3>
-   <div class="skills_content">
-    <article class="skill"><svg class="i"><use href="#i-badge"/></svg><div><h4>Machine learning</h4><small>Deep learning</small></div></article>
-    <article class="skill"><svg class="i"><use href="#i-badge"/></svg><div><h4>Computer vision</h4><small>Image processing</small></div></article>
-    <article class="skill"><svg class="i"><use href="#i-badge"/></svg><div><h4>Data mining</h4><small>Google Colab, Kaggle</small></div></article>
-    <article class="skill"><svg class="i"><use href="#i-badge"/></svg><div><h4>Python</h4><small>Tkinter, KivyMD, Flask, Django</small></div></article>
-    <article class="skill"><svg class="i"><use href="#i-badge"/></svg><div><h4>Dart (Flutter)</h4><small>Mobile apps</small></div></article>
-    <article class="skill"><svg class="i"><use href="#i-badge"/></svg><div><h4>SQL</h4><small>Programming</small></div></article>
+ <div class="wrap">
+  <div class="sec-head"><h2>Skills</h2><p>Where each one was used</p></div>
+  <div class="skills">
+   <div class="card">
+    <h3><svg class="i"><use href="#i-cpu"/></svg>AI and Data</h3>
+    <div class="skill"><b>Machine learning</b><span>Diabetes prediction study, Springer 2024</span></div>
+    <div class="skill"><b>Deep learning and computer vision</b><span>Coursework: Deep Learning 95, Computer Vision 96, Image Processing 94</span></div>
+    <div class="skill"><b>Data mining</b><span>Bachelor's coursework; Google Colab and Kaggle</span></div>
    </div>
-  </div>
-  <div>
-   <h3>Security and Tools</h3>
-   <div class="skills_content">
-    <article class="skill"><svg class="i"><use href="#i-badge"/></svg><div><h4>Prompt-injection defense</h4><small>LLM agents, AgentDojo</small></div></article>
-    <article class="skill"><svg class="i"><use href="#i-badge"/></svg><div><h4>Cryptography</h4><small>Fundamentals</small></div></article>
-    <article class="skill"><svg class="i"><use href="#i-badge"/></svg><div><h4>Databases</h4><small>MongoDB, SQL Server, Oracle</small></div></article>
-    <article class="skill"><svg class="i"><use href="#i-badge"/></svg><div><h4>Git and GitHub</h4><small>Version control</small></div></article>
-    <article class="skill"><svg class="i"><use href="#i-badge"/></svg><div><h4>Ubuntu Linux</h4><small>Windows</small></div></article>
-    <article class="skill"><svg class="i"><use href="#i-badge"/></svg><div><h4>Languages</h4><small>Arabic native, English intermediate</small></div></article>
+   <div class="card">
+    <h3><svg class="i"><use href="#i-shield"/></svg>Security</h3>
+    <div class="skill"><b>Prompt-injection defense for LLM agents</b><span>RA-PALADIN, evaluated on AgentDojo</span></div>
+    <div class="skill"><b>Cryptography</b><span>Master's course: Cryptography and Secure Communications</span></div>
+    <div class="skill"><b>Security management</b><span>Master's course: Information Systems Security Management</span></div>
+   </div>
+   <div class="card">
+    <h3><svg class="i"><use href="#i-tool"/></svg>Programming and Tools</h3>
+    <div class="skill"><b>Python</b><span>RA-PALADIN; Tkinter, KivyMD, Flask, Django</span></div>
+    <div class="skill"><b>Dart (Flutter)</b><span>Mobile Application Programming, grade 100</span></div>
+    <div class="skill"><b>Databases</b><span>SQL, MongoDB, SQL Server, Oracle; employee data system at the Greater Benghazi Directorate</span></div>
+    <div class="skill"><b>Git, GitHub, Ubuntu Linux, Windows</b><span>Daily tools</span></div>
+    <div class="skill"><b>Languages</b><span>Arabic: native; English: intermediate</span></div>
    </div>
   </div>
  </div>
-</section>
-
-<section id="publication">
- <h5>My Research</h5>
- <h2>Publication &amp; Research</h2>
- <div class="container pub_container">
-  <article class="pub_item">
-   <span class="badge">Springer &middot; CCIS &middot; 2024</span>
-   <h3>Enhancing a System for Predicting Diabetes Utilizing Conventional Machine Learning Approaches</h3>
-   <p>Karghli, Q., Abdo, A. A., Mohamed, A. A., and Banini, F. In <i>Information and Communications Technologies (ILCICT 2023)</i>, Communications in Computer and Information Science, pp. 257&ndash;268. Springer Nature Switzerland. First author; won Second Best Scientific Paper at ILCICT 2023, Tripoli.</p>
-   <div class="pub_cta">
-    <a href="https://link.springer.com/chapter/10.1007/978-3-031-62624-1_21" class="btn btn-primary" target="_blank" rel="noopener">Read on Springer</a>
-    <a href="https://doi.org/10.1007/978-3-031-62624-1_21" class="btn" target="_blank" rel="noopener">DOI</a>
-   </div>
-  </article>
-  <article class="pub_item">
-   <span class="badge">Master's research &middot; In progress</span>
-   <h3>RA-PALADIN: Risk-Adaptive Defense Against Prompt-Injection Attacks on LLM Agents</h3>
-   <p>Research proposal at the Graduate School of Security and Legal Sciences, built in Python and evaluated on the AgentDojo benchmark. Supervisor: Ibrahim Ashlibek.</p>
-  </article>
- </div>
-</section>
-
-<section id="awards">
- <h5>Recognition</h5>
- <h2>Honors &amp; Training</h2>
- <ul class="container awards_list">
-  <li><svg class="i"><use href="#i-award"/></svg><div>Second Best Scientific Paper Award, 2nd International Libyan Conference on Information and Communications Technologies (ILCICT 2023)<br><small>Corinthia Hotel, Tripoli, 4&ndash;6 September 2023</small></div></li>
-  <li><svg class="i"><use href="#i-award"/></svg><div>Employee of the Month, G&eacute;ant, Senwan Holding Group<br><small>July 2025</small></div></li>
-  <li><svg class="i"><use href="#i-award"/></svg><div>Certificate of appreciation for distinguished participation, First Scientific Conference on Technology and Innovation (LCTI-2024)<br><small>College of Computer Technology, Benghazi, June 2024</small></div></li>
-  <li><svg class="i"><use href="#i-award"/></svg><div>Certificate of appreciation, Distinctive Ideas scientific activity<br><small>College of Computer Technology, Benghazi, December 2022</small></div></li>
-  <li><svg class="i"><use href="#i-award"/></svg><div>Certificate of appreciation for participation, Benghazi Programming Competition 2022<br><small>Libyan International Medical University, March 2022</small></div></li>
-  <li><svg class="i"><use href="#i-cap"/></svg><div>Inclusive Entrepreneurship Business Training, 60 hours, CEFE Academy (INEO Global)<br><small>Developed and presented a business plan</small></div></li>
-  <li><svg class="i"><use href="#i-cap"/></svg><div>Edraak: Robo Maker; Introduction to Artificial Intelligence; Data Science and Machine Learning<br><small>2026</small></div></li>
-  <li><svg class="i"><use href="#i-cap"/></svg><div>Artificial Intelligence Marketing, AlqadasiBiz for Business and Marketing Solutions<br><small>November 2024</small></div></li>
- </ul>
 </section>
 
 <section id="contact">
- <h5>Get In Touch</h5>
- <h2>Contact Me</h2>
- <div class="container contact_container">
-  <div class="contact_options">
-   <article class="contact_option"><svg class="i contact_option-icon"><use href="#i-mail"/></svg><h4>Email</h4><h5>qusay1201129@gmail.com</h5><a href="mailto:qusay1201129@gmail.com">Send a message</a></article>
-   <article class="contact_option"><svg class="i contact_option-icon"><use href="#i-phone"/></svg><h4>WhatsApp</h4><h5>+218 94 510 2551</h5><a href="https://wa.me/218945102551" target="_blank" rel="noopener">Send a message</a></article>
-   <article class="contact_option"><svg class="i contact_option-icon"><use href="#i-gh"/></svg><h4>GitHub</h4><h5>qusayqusay</h5><a href="https://github.com/qusayqusay" target="_blank" rel="noopener">View profile</a></article>
+ <div class="wrap">
+  <div class="sec-head"><h2>Contact</h2></div>
+  <div class="contact">
+   <div class="card">
+    <div class="item"><span class="ic"><svg class="i"><use href="#i-mail"/></svg></span><div><small>Email</small><a href="mailto:qusay1201129@gmail.com">qusay1201129@gmail.com</a></div></div>
+    <div class="item"><span class="ic"><svg class="i"><use href="#i-phone"/></svg></span><div><small>WhatsApp</small><a href="https://wa.me/218945102551" target="_blank" rel="noopener">+218 94 510 2551</a></div></div>
+    <div class="item"><span class="ic"><svg class="i"><use href="#i-gh"/></svg></span><div><small>GitHub</small><a href="https://github.com/qusayqusay" target="_blank" rel="noopener">github.com/qusayqusay</a></div></div>
+    <div class="item"><span class="ic"><svg class="i"><use href="#i-pin"/></svg></span><div><small>Location</small>Benghazi, Libya</div></div>
+   </div>
+   <form class="card" id="contact-form">
+    <label>Your name<input type="text" name="name" required autocomplete="name"></label>
+    <label>Your email<input type="email" name="email" required autocomplete="email"></label>
+    <label>Message<textarea name="message" required></textarea></label>
+    <button type="submit" class="btn btn-primary"><svg class="i"><use href="#i-mail"/></svg>Send message</button>
+   </form>
   </div>
-  <form id="contact-form">
-   <input type="text" name="name" placeholder="Your Full Name" required>
-   <input type="email" name="email" placeholder="Your Email" required>
-   <textarea name="message" rows="7" placeholder="Your Message" required></textarea>
-   <button type="submit" class="btn btn-primary">Send Message</button>
-  </form>
  </div>
 </section>
-
 </main>
 
 <footer>
- <a href="#home" class="footer_logo">Qasi Ayad</a>
- <ul class="permalinks">
-  <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#education">Education</a></li><li><a href="#skills">Skills</a></li><li><a href="#publication">Publication</a></li><li><a href="#contact">Contact</a></li>
- </ul>
- <div class="footer_socials">
-  <a href="https://github.com/qusayqusay" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i"><use href="#i-gh"/></svg></a>
-  <a href="https://doi.org/10.1007/978-3-031-62624-1_21" target="_blank" rel="noopener" aria-label="Springer publication"><svg class="i"><use href="#i-link"/></svg></a>
-  <a href="mailto:qusay1201129@gmail.com" aria-label="Email"><svg class="i"><use href="#i-mail"/></svg></a>
+ <div class="wrap">
+  <span>&copy; 2026 Qasi Ateeyah Husayn Ayad</span>
+  <span><a href="Qasi_Ayad_CV.pdf" download>CV (PDF)</a> &middot; <a href="https://github.com/qusayqusay" target="_blank" rel="noopener">GitHub</a> &middot; <a href="#top">Back to top</a></span>
  </div>
- <div class="footer_copyright"><small>&copy; 2026 Qasi Ateeyah Husayn Ayad. All rights reserved.</small></div>
 </footer>
+
+<dialog id="viewer" aria-label="Certificate">
+ <img id="viewer-img" src="data:," alt="">
+ <div class="cap"><span id="viewer-cap"></span><button type="button" id="viewer-close">Close</button></div>
+</dialog>
 
 <script>
 (function(){
- var links=[].slice.call(document.querySelectorAll('nav a'));
- var ids=links.map(function(a){return a.getAttribute('href').slice(1)});
- function onScroll(){
-  var cur=ids[0];
-  ids.forEach(function(id){var el=document.getElementById(id);if(el&&el.getBoundingClientRect().top<window.innerHeight*0.4)cur=id;});
-  links.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+cur)});
- }
+ var d=document.getElementById('viewer'),vi=document.getElementById('viewer-img'),vc=document.getElementById('viewer-cap');
+ document.querySelectorAll('.cert button').forEach(function(b){
+  b.addEventListener('click',function(){vi.src=b.dataset.full;vi.alt=b.dataset.cap;vc.textContent=b.dataset.cap;if(d.showModal)d.showModal();else window.open(b.dataset.full);});
+ });
+ document.getElementById('viewer-close').addEventListener('click',function(){d.close()});
+ d.addEventListener('click',function(e){if(e.target===d)d.close()});
+ var links=[].slice.call(document.querySelectorAll('.menu a'));
+ function onScroll(){var cur='';links.forEach(function(a){var s=document.querySelector(a.getAttribute('href'));if(s&&s.getBoundingClientRect().top<140)cur=a.getAttribute('href');});links.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')===cur)});}
  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
  var f=document.getElementById('contact-form');
- f.addEventListener('submit',function(e){
-  e.preventDefault();
-  var n=f.name.value,m=f.email.value,t=f.message.value;
-  var body=t+'\n\n'+n+' ('+m+')';
-  window.location.href='mailto:qusay1201129@gmail.com?subject='+encodeURIComponent('Message from '+n)+'&body='+encodeURIComponent(body);
-  f.reset();
- });
+ f.addEventListener('submit',function(e){e.preventDefault();var n=f.name.value,m=f.email.value,t=f.message.value;
+  window.location.href='mailto:qusay1201129@gmail.com?subject='+encodeURIComponent('Message from '+n)+'&body='+encodeURIComponent(t+'\n\n'+n+' ('+m+')');f.reset();});
 })();
 </script>
 </body>
