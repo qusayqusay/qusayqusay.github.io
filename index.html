@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>document.documentElement.classList.add("js")</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Qasi Ateeyah Husayn Ayad | AI and Cyber Security Researcher</title>
 <meta name="description" content="Qasi Ateeyah Husayn Ayad: AI and cyber security researcher, master's student in cyber security and digital forensics, and first author of a Springer-published machine learning paper.">
@@ -166,6 +167,63 @@ footer a{color:#dfe7f1}
  .tl{break-inside:avoid}
  a{color:#000}
 }
+
+/* ===== cinematic motion ===== */
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,#0e9f8e,#3fd1bf,#7fe3d6);z-index:30}
+.hero{position:relative;isolation:isolate;background-size:220% 220%;animation:heroShift 22s ease-in-out infinite alternate}
+@keyframes heroShift{0%{background-position:0% 30%}100%{background-position:100% 70%}}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(70px);z-index:-1;pointer-events:none}
+.hero::before{width:520px;height:520px;left:-140px;top:-160px;background:radial-gradient(circle,rgba(14,159,142,.42),transparent 70%);animation:orbA 18s ease-in-out infinite alternate}
+.hero::after{width:460px;height:460px;right:-120px;bottom:-200px;background:radial-gradient(circle,rgba(63,120,209,.35),transparent 70%);animation:orbB 24s ease-in-out infinite alternate}
+@keyframes orbA{to{transform:translate(120px,90px) scale(1.15)}}
+@keyframes orbB{to{transform:translate(-110px,-80px) scale(1.1)}}
+.hero .grid-lines{position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.12;background-image:linear-gradient(rgba(255,255,255,.5) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.5) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse at 30% 40%,#000 20%,transparent 70%);mask-image:radial-gradient(ellipse at 30% 40%,#000 20%,transparent 70%);animation:gridMove 30s linear infinite}
+@keyframes gridMove{to{background-position:56px 56px,56px 56px}}
+.js .hero .enter{opacity:0;transform:translateY(22px);animation:enter .9s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes enter{to{opacity:1;transform:none}}
+.js .hero .e1{animation-delay:.1s}.js .hero .e2{animation-delay:.25s}.js .hero .e3{animation-delay:.4s}.js .hero .e4{animation-delay:.55s}.js .hero .e5{animation-delay:.7s}.js .hero .e6{animation-delay:.85s}.js .hero .e7{animation-delay:1s}
+.js .portrait{opacity:0;animation:portraitIn 1.3s cubic-bezier(.2,.7,.2,1) .35s forwards}
+@keyframes portraitIn{from{opacity:0;clip-path:inset(100% 0 0 0 round 24px);transform:translateY(30px) scale(.97)}to{opacity:1;clip-path:inset(0 0 0 0 round 24px);transform:none}}
+.portrait{will-change:translate}
+.portrait::before{animation:frameFloat 7s ease-in-out infinite alternate}
+@keyframes frameFloat{to{transform:translate(-8px,-8px)}}
+.hero h1 .shine{background:linear-gradient(100deg,#fff 0%,#fff 40%,#7fe3d6 50%,#fff 60%,#fff 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s ease-in-out 1.6s infinite}
+@keyframes shine{0%{background-position:100% 0}40%,100%{background-position:-60% 0}}
+.scroll-cue{position:absolute;left:50%;bottom:58px;transform:translateX(-50%);width:22px;height:36px;border:2px solid rgba(255,255,255,.35);border-radius:12px;display:block}
+.scroll-cue::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#3fd1bf;animation:cue 1.8s ease-in-out infinite}
+@keyframes cue{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.in{opacity:1;transform:none}
+.sec-head::after{transform-origin:0 50%;transition:transform 1.1s cubic-bezier(.2,.7,.2,1) .2s}
+.js .sec-head.reveal::after{transform:scaleX(0)}
+.js .sec-head.reveal.in::after{transform:scaleX(1)}
+.timeline{position:relative}
+.timeline::before{content:"";position:absolute;left:200px;top:10px;bottom:10px;width:2px;background:linear-gradient(#0e9f8e,rgba(14,159,142,.08));transform-origin:top;transform:scaleY(var(--draw,1));transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.js .timeline::before{--draw:0}
+.js .timeline.in::before{--draw:1}
+.tl .card{position:relative}
+.tl .card::before{content:"";position:absolute;left:-31px;top:30px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--accent);box-shadow:0 0 0 4px rgba(14,159,142,.15)}
+.card,.stat,.cert{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,border-color .35s}
+.card:hover,.stat:hover,.cert:hover{transform:translateY(-4px);box-shadow:0 2px 4px rgba(15,27,45,.06),0 18px 40px rgba(15,27,45,.12);border-color:#cfe9e5}
+.cert button{overflow:hidden}
+.cert button img{transition:transform .7s cubic-bezier(.2,.7,.2,1),filter .7s}
+.cert:hover button img{transform:scale(1.06);filter:saturate(1.1)}
+.stat b{font-variant-numeric:tabular-nums}
+.btn-primary{position:relative;overflow:hidden}
+.btn-primary::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);transition:left .7s}
+.btn-primary:hover::after{left:120%}
+.chip{transition:background .25s,color .25s}
+.chip:hover{background:var(--accent-soft);color:#08675d}
+dialog[open]{animation:pop .35s cubic-bezier(.2,.7,.2,1)}
+@keyframes pop{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+@media (max-width:900px){.timeline::before,.tl .card::before{display:none}.scroll-cue{display:none}.hero::before{width:320px;height:320px}.hero::after{width:300px;height:300px}}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+ .js .reveal,.js .hero .enter,.js .portrait{opacity:1!important;transform:none!important;clip-path:none!important}
+ .js .timeline::before,.js .sec-head.reveal::after{transform:none!important}
+ .hero h1 .shine{color:#fff;background:none}
+}
+@media print{.progress,.scroll-cue,.grid-lines{display:none!important}.js .reveal{opacity:1!important;transform:none!important}.hero::before,.hero::after{display:none}}
 </style>
 </head>
 <body>
@@ -183,6 +241,7 @@ footer a{color:#dfe7f1}
  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></symbol>
 </svg>
 
+<div class="progress" aria-hidden="true"></div>
 <header class="topbar">
  <div class="wrap">
   <a href="#top" class="brand">Qasi <span>Ayad</span></a>
@@ -194,18 +253,19 @@ footer a{color:#dfe7f1}
 
 <main id="top">
 <div class="hero">
+ <div class="grid-lines" aria-hidden="true"></div>
  <div class="wrap">
   <div>
-   <span class="eyebrow">AI &amp; Cyber Security</span>
-   <h1>Qasi Ateeyah Husayn Ayad</h1>
-   <p class="alias">Published under the name Qusay Karghli</p>
-   <p class="headline"><b>AI and Cyber Security Researcher</b> | Defending LLM Agents Against Prompt Injection</p>
-   <p class="lead">Master's student in Cyber Security and Digital Forensics, first author of a Springer-published machine learning paper, and winner of the Second Best Scientific Paper award at ILCICT 2023.</p>
-   <div class="cta">
+   <span class="eyebrow enter e1">AI &amp; Cyber Security</span>
+   <h1 class="enter e2"><span class="shine">Qasi Ateeyah Husayn Ayad</span></h1>
+   <p class="alias enter e3">Published under the name Qusay Karghli</p>
+   <p class="headline enter e4"><b>AI and Cyber Security Researcher</b> | Defending LLM Agents Against Prompt Injection</p>
+   <p class="lead enter e5">Master's student in Cyber Security and Digital Forensics, first author of a Springer-published machine learning paper, and winner of the Second Best Scientific Paper award at ILCICT 2023.</p>
+   <div class="cta enter e6">
     <a href="Qasi_Ayad_CV.pdf" class="btn btn-primary" download><svg class="i"><use href="#i-down"/></svg>Download CV (PDF)</a>
     <a href="https://doi.org/10.1007/978-3-031-62624-1_21" class="btn btn-ghost" target="_blank" rel="noopener"><svg class="i"><use href="#i-book"/></svg>Springer publication</a>
    </div>
-   <div class="contact-row">
+   <div class="contact-row enter e7">
     <span><svg class="i"><use href="#i-pin"/></svg>Benghazi, Libya</span>
     <a href="mailto:qusay1201129@gmail.com"><svg class="i"><use href="#i-mail"/></svg>qusay1201129@gmail.com</a>
     <a href="https://wa.me/218945102551" target="_blank" rel="noopener"><svg class="i"><use href="#i-phone"/></svg>+218 94 510 2551</a>
@@ -214,27 +274,28 @@ footer a{color:#dfe7f1}
   </div>
   <div class="portrait"><img src="assets/about_me.webp" alt="Portrait of Qasi Ateeyah Husayn Ayad" width="600" height="900"></div>
  </div>
+ <a href="#about" class="scroll-cue" aria-label="Scroll to About"></a>
 </div>
 
 <div class="stats">
  <div class="wrap">
-  <div class="stat"><b>88.6%</b><span>Bachelor's average, grade Excellent</span></div>
-  <div class="stat"><b>Springer</b><span>First-author paper, 2024</span></div>
-  <div class="stat"><b>2nd Best Paper</b><span>ILCICT 2023, Tripoli</span></div>
-  <div class="stat"><b>95.14%</b><span>Final semester average</span></div>
+  <div class="reveal stat"><b data-count="88.6" data-dec="1" data-suffix="%">88.6%</b><span>Bachelor's average, grade Excellent</span></div>
+  <div class="reveal stat"><b>Springer</b><span>First-author paper, 2024</span></div>
+  <div class="reveal stat"><b>2nd Best Paper</b><span>ILCICT 2023, Tripoli</span></div>
+  <div class="reveal stat"><b data-count="95.14" data-dec="2" data-suffix="%">95.14%</b><span>Final semester average</span></div>
  </div>
 </div>
 
 <section id="about">
  <div class="wrap">
-  <div class="sec-head"><h2>About</h2><p>Profile and research focus</p></div>
+  <div class="sec-head reveal"><h2>About</h2><p>Profile and research focus</p></div>
   <div class="about">
-   <div class="card">
+   <div class="reveal card">
     <p>I am an artificial intelligence graduate (Technical Bachelor in Computing, AI specialization, 88.6%, grade Excellent) and the first author of a Springer-published machine learning paper that won Second Best Scientific Paper at ILCICT 2023.</p>
     <p>I am now a master's student in Cyber Security and Digital Forensics. My research proposal, RA-PALADIN, builds a risk-adaptive defense that protects AI agents from prompt-injection attacks.</p>
     <p>I am seeking a fully funded graduate scholarship to deepen my research in artificial intelligence and computer engineering, and to build skills that can serve healthcare, education and transportation in Libya.</p>
    </div>
-   <div class="card focus">
+   <div class="reveal card focus">
     <h3>Research focus</h3>
     <ul>
      <li><svg class="i"><use href="#i-check"/></svg>Security of LLM agents and prompt-injection defense</li>
@@ -249,11 +310,11 @@ footer a{color:#dfe7f1}
 
 <section id="education">
  <div class="wrap">
-  <div class="sec-head"><h2>Education</h2></div>
-  <div class="timeline">
+  <div class="sec-head reveal"><h2>Education</h2></div>
+  <div class="timeline reveal-line">
    <div class="tl">
     <div class="tl-date">Fall 2026 to present</div>
-    <div class="card">
+    <div class="reveal card">
      <span class="tag">In progress</span>
      <h3>Master's in Cyber Security and Digital Forensics</h3>
      <p class="org">Graduate School of Security and Legal Sciences, Ministry of Interior, Benghazi, Libya</p>
@@ -265,7 +326,7 @@ footer a{color:#dfe7f1}
    </div>
    <div class="tl">
     <div class="tl-date">Spring 2020 to Fall 2023/24</div>
-    <div class="card">
+    <div class="reveal card">
      <span class="tag gold">Grade: Excellent</span>
      <h3>Technical Bachelor in Computing, Artificial Intelligence specialization</h3>
      <p class="org">Computer Technologies Department, College of Computer Technology, Benghazi (Ministry of Technical and Vocational Education), Libya</p>
@@ -283,9 +344,9 @@ footer a{color:#dfe7f1}
 
 <section id="research">
  <div class="wrap">
-  <div class="sec-head"><h2>Research &amp; Publication</h2></div>
+  <div class="sec-head reveal"><h2>Research &amp; Publication</h2></div>
   <div class="research">
-   <article class="card">
+   <article class="reveal card">
     <span class="tag">Springer &middot; CCIS &middot; 2024</span>
     <h3>Enhancing a System for Predicting Diabetes Utilizing Conventional Machine Learning Approaches</h3>
     <p class="cite">Karghli, Q., Abdo, A. A., Mohamed, A. A., and Banini, F. (2024). In <i>Information and Communications Technologies (ILCICT 2023)</i>, Communications in Computer and Information Science, pp. 257&ndash;268. Springer Nature Switzerland.</p>
@@ -295,7 +356,7 @@ footer a{color:#dfe7f1}
      <a href="https://doi.org/10.1007/978-3-031-62624-1_21" class="btn btn-line" target="_blank" rel="noopener">DOI: 10.1007/978-3-031-62624-1_21</a>
     </div>
    </article>
-   <article class="card">
+   <article class="reveal card">
     <span class="tag">Master's research &middot; In progress</span>
     <h3>RA-PALADIN: Risk-Adaptive Defense Against Prompt-Injection Attacks on LLM Agents</h3>
     <p class="cite">A risk-adaptive defense against prompt-injection attacks on LLM agents, built in Python and evaluated on the AgentDojo benchmark. Graduate School of Security and Legal Sciences; supervisor: Ibrahim Ashlibek.</p>
@@ -306,11 +367,11 @@ footer a{color:#dfe7f1}
 
 <section id="experience">
  <div class="wrap">
-  <div class="sec-head"><h2>Experience</h2></div>
-  <div class="timeline">
+  <div class="sec-head reveal"><h2>Experience</h2></div>
+  <div class="timeline reveal-line">
    <div class="tl">
     <div class="tl-date">2025</div>
-    <div class="card">
+    <div class="reveal card">
      <h3>HR Officer</h3>
      <p class="org">G&eacute;ant, Senwan Holding Group, Libya</p>
      <ul>
@@ -321,7 +382,7 @@ footer a{color:#dfe7f1}
    </div>
    <div class="tl">
     <div class="tl-date">From November 2024</div>
-    <div class="card">
+    <div class="reveal card">
      <h3>Computer Technician (Supervisor)</h3>
      <p class="org">Greater Benghazi Directorate, Benghazi, Libya</p>
      <ul>
@@ -335,19 +396,19 @@ footer a{color:#dfe7f1}
 
 <section id="certificates">
  <div class="wrap">
-  <div class="sec-head"><h2>Certificates &amp; Awards</h2><p>Tap a certificate to see the original</p></div>
+  <div class="sec-head reveal"><h2>Certificates &amp; Awards</h2><p>Tap a certificate to see the original</p></div>
   <div class="certs">
-   <article class="cert"><button type="button" data-full="assets/certs/ilcict-2023-award.webp" data-cap="Second Best Scientific Paper Award, ILCICT 2023"><img src="assets/certs/ilcict-2023-award-thumb.webp" alt="ILCICT 2023 Second Best Scientific Paper Award certificate" width="520" height="370" loading="lazy"></button><div class="body"><span class="tag gold">Award</span><h3>Second Best Scientific Paper Award</h3><p>2nd International Libyan Conference on Information and Communications Technologies (ILCICT 2023), Corinthia Hotel, Tripoli, 4&ndash;6 September 2023</p></div></article>
-   <article class="cert"><button type="button" data-full="assets/certs/employee-of-the-month-2025.webp" data-cap="Employee of the Month, G&eacute;ant, Senwan Holding Group"><img src="assets/certs/employee-of-the-month-2025-thumb.webp" alt="Employee of the Month certificate from G&eacute;ant" width="520" height="371" loading="lazy"></button><div class="body"><span class="tag gold">Award</span><h3>Employee of the Month</h3><p>G&eacute;ant, Senwan Holding Group, July 2025</p></div></article>
-   <article class="cert"><button type="button" data-full="assets/certs/lcti-2024-appreciation.webp" data-cap="Certificate of appreciation, LCTI-2024"><img src="assets/certs/lcti-2024-appreciation-thumb.webp" alt="LCTI-2024 certificate of appreciation" width="520" height="368" loading="lazy"></button><div class="body"><span class="tag">Appreciation</span><h3>First Scientific Conference on Technology and Innovation (LCTI-2024)</h3><p>Distinguished participation, College of Computer Technology, Benghazi, June 2024</p></div></article>
-   <article class="cert"><button type="button" data-full="assets/certs/cefe-entrepreneurship.webp" data-cap="Inclusive Entrepreneurship Business Training, CEFE Academy"><img src="assets/certs/cefe-entrepreneurship-thumb.webp" alt="CEFE Academy certificate of achievement" width="520" height="368" loading="lazy"></button><div class="body"><span class="tag">Training</span><h3>Inclusive Entrepreneurship Business Training</h3><p>60 hours, CEFE Academy (INEO Global); developed and presented a business plan</p></div></article>
-   <article class="cert"><button type="button" data-full="assets/certs/ai-marketing-2024.webp" data-cap="Artificial Intelligence Marketing, AlQadasiBiz"><img src="assets/certs/ai-marketing-2024-thumb.webp" alt="Artificial Intelligence Marketing certificate of attendance" width="520" height="368" loading="lazy"></button><div class="body"><span class="tag">Training</span><h3>Artificial Intelligence Marketing</h3><p>AlQadasiBiz for Business and Marketing Solutions, online course, 11 November 2024</p></div></article>
-   <article class="cert"><button type="button" data-full="assets/certs/distinctive-ideas-2022.webp" data-cap="Certificate of appreciation, Distinctive Ideas"><img src="assets/certs/distinctive-ideas-2022-thumb.webp" alt="Distinctive Ideas certificate of appreciation" width="520" height="372" loading="lazy"></button><div class="body"><span class="tag">Appreciation</span><h3>Distinctive Ideas scientific activity</h3><p>College of Computer Technology, Benghazi, 19 December 2022</p></div></article>
-   <article class="cert"><button type="button" data-full="assets/certs/programming-competition-2022.webp" data-cap="Certificate of appreciation, Benghazi Programming Competition 2022"><img src="assets/certs/programming-competition-2022-thumb.webp" alt="Benghazi Programming Competition 2022 certificate" width="520" height="372" loading="lazy"></button><div class="body"><span class="tag">Appreciation</span><h3>Benghazi Programming Competition 2022</h3><p>Faculty of Information Technology, Libyan International Medical University, 5&ndash;6 March 2022</p></div></article>
+   <article class="reveal cert"><button type="button" data-full="assets/certs/ilcict-2023-award.webp" data-cap="Second Best Scientific Paper Award, ILCICT 2023"><img src="assets/certs/ilcict-2023-award-thumb.webp" alt="ILCICT 2023 Second Best Scientific Paper Award certificate" width="520" height="370" loading="lazy"></button><div class="body"><span class="tag gold">Award</span><h3>Second Best Scientific Paper Award</h3><p>2nd International Libyan Conference on Information and Communications Technologies (ILCICT 2023), Corinthia Hotel, Tripoli, 4&ndash;6 September 2023</p></div></article>
+   <article class="reveal cert"><button type="button" data-full="assets/certs/employee-of-the-month-2025.webp" data-cap="Employee of the Month, G&eacute;ant, Senwan Holding Group"><img src="assets/certs/employee-of-the-month-2025-thumb.webp" alt="Employee of the Month certificate from G&eacute;ant" width="520" height="371" loading="lazy"></button><div class="body"><span class="tag gold">Award</span><h3>Employee of the Month</h3><p>G&eacute;ant, Senwan Holding Group, July 2025</p></div></article>
+   <article class="reveal cert"><button type="button" data-full="assets/certs/lcti-2024-appreciation.webp" data-cap="Certificate of appreciation, LCTI-2024"><img src="assets/certs/lcti-2024-appreciation-thumb.webp" alt="LCTI-2024 certificate of appreciation" width="520" height="368" loading="lazy"></button><div class="body"><span class="tag">Appreciation</span><h3>First Scientific Conference on Technology and Innovation (LCTI-2024)</h3><p>Distinguished participation, College of Computer Technology, Benghazi, June 2024</p></div></article>
+   <article class="reveal cert"><button type="button" data-full="assets/certs/cefe-entrepreneurship.webp" data-cap="Inclusive Entrepreneurship Business Training, CEFE Academy"><img src="assets/certs/cefe-entrepreneurship-thumb.webp" alt="CEFE Academy certificate of achievement" width="520" height="368" loading="lazy"></button><div class="body"><span class="tag">Training</span><h3>Inclusive Entrepreneurship Business Training</h3><p>60 hours, CEFE Academy (INEO Global); developed and presented a business plan</p></div></article>
+   <article class="reveal cert"><button type="button" data-full="assets/certs/ai-marketing-2024.webp" data-cap="Artificial Intelligence Marketing, AlQadasiBiz"><img src="assets/certs/ai-marketing-2024-thumb.webp" alt="Artificial Intelligence Marketing certificate of attendance" width="520" height="368" loading="lazy"></button><div class="body"><span class="tag">Training</span><h3>Artificial Intelligence Marketing</h3><p>AlQadasiBiz for Business and Marketing Solutions, online course, 11 November 2024</p></div></article>
+   <article class="reveal cert"><button type="button" data-full="assets/certs/distinctive-ideas-2022.webp" data-cap="Certificate of appreciation, Distinctive Ideas"><img src="assets/certs/distinctive-ideas-2022-thumb.webp" alt="Distinctive Ideas certificate of appreciation" width="520" height="372" loading="lazy"></button><div class="body"><span class="tag">Appreciation</span><h3>Distinctive Ideas scientific activity</h3><p>College of Computer Technology, Benghazi, 19 December 2022</p></div></article>
+   <article class="reveal cert"><button type="button" data-full="assets/certs/programming-competition-2022.webp" data-cap="Certificate of appreciation, Benghazi Programming Competition 2022"><img src="assets/certs/programming-competition-2022-thumb.webp" alt="Benghazi Programming Competition 2022 certificate" width="520" height="372" loading="lazy"></button><div class="body"><span class="tag">Appreciation</span><h3>Benghazi Programming Competition 2022</h3><p>Faculty of Information Technology, Libyan International Medical University, 5&ndash;6 March 2022</p></div></article>
   </div>
   <div class="cert-list">
-   <div class="card"><span class="tag gold">Degree</span><h3>Graduation Certificate, Technical Bachelor in Computing (AI)</h3><p>College of Computer Technology, Benghazi, issued 11 June 2024. Cumulative average 88.6%, grade Excellent. Original available on request.</p></div>
-   <div class="card"><span class="tag">Online courses</span><h3>Edraak</h3><p>Robo Maker; Introduction to Artificial Intelligence; Data Science and Machine Learning (2026).</p></div>
+   <div class="reveal card"><span class="tag gold">Degree</span><h3>Graduation Certificate, Technical Bachelor in Computing (AI)</h3><p>College of Computer Technology, Benghazi, issued 11 June 2024. Cumulative average 88.6%, grade Excellent. Original available on request.</p></div>
+   <div class="reveal card"><span class="tag">Online courses</span><h3>Edraak</h3><p>Robo Maker; Introduction to Artificial Intelligence; Data Science and Machine Learning (2026).</p></div>
   </div>
   <p class="note">All certificates belong to Qasi Ateeyah Husayn Ayad. Some show other spellings of the same name, such as Qusay Karghli, Qusay Alkaraghuli or Qsai Attiya.</p>
  </div>
@@ -355,21 +416,21 @@ footer a{color:#dfe7f1}
 
 <section id="skills">
  <div class="wrap">
-  <div class="sec-head"><h2>Skills</h2><p>Where each one was used</p></div>
+  <div class="sec-head reveal"><h2>Skills</h2><p>Where each one was used</p></div>
   <div class="skills">
-   <div class="card">
+   <div class="reveal card">
     <h3><svg class="i"><use href="#i-cpu"/></svg>AI and Data</h3>
     <div class="skill"><b>Machine learning</b><span>Diabetes prediction study, Springer 2024</span></div>
     <div class="skill"><b>Deep learning and computer vision</b><span>Coursework: Deep Learning 95, Computer Vision 96, Image Processing 94</span></div>
     <div class="skill"><b>Data mining</b><span>Bachelor's coursework; Google Colab and Kaggle</span></div>
    </div>
-   <div class="card">
+   <div class="reveal card">
     <h3><svg class="i"><use href="#i-shield"/></svg>Security</h3>
     <div class="skill"><b>Prompt-injection defense for LLM agents</b><span>RA-PALADIN, evaluated on AgentDojo</span></div>
     <div class="skill"><b>Cryptography</b><span>Master's course: Cryptography and Secure Communications</span></div>
     <div class="skill"><b>Security management</b><span>Master's course: Information Systems Security Management</span></div>
    </div>
-   <div class="card">
+   <div class="reveal card">
     <h3><svg class="i"><use href="#i-tool"/></svg>Programming and Tools</h3>
     <div class="skill"><b>Python</b><span>RA-PALADIN; Tkinter, KivyMD, Flask, Django</span></div>
     <div class="skill"><b>Dart (Flutter)</b><span>Mobile Application Programming, grade 100</span></div>
@@ -383,15 +444,15 @@ footer a{color:#dfe7f1}
 
 <section id="contact">
  <div class="wrap">
-  <div class="sec-head"><h2>Contact</h2></div>
+  <div class="sec-head reveal"><h2>Contact</h2></div>
   <div class="contact">
-   <div class="card">
+   <div class="reveal card">
     <div class="item"><span class="ic"><svg class="i"><use href="#i-mail"/></svg></span><div><small>Email</small><a href="mailto:qusay1201129@gmail.com">qusay1201129@gmail.com</a></div></div>
     <div class="item"><span class="ic"><svg class="i"><use href="#i-phone"/></svg></span><div><small>WhatsApp</small><a href="https://wa.me/218945102551" target="_blank" rel="noopener">+218 94 510 2551</a></div></div>
     <div class="item"><span class="ic"><svg class="i"><use href="#i-gh"/></svg></span><div><small>GitHub</small><a href="https://github.com/qusayqusay" target="_blank" rel="noopener">github.com/qusayqusay</a></div></div>
     <div class="item"><span class="ic"><svg class="i"><use href="#i-pin"/></svg></span><div><small>Location</small>Benghazi, Libya</div></div>
    </div>
-   <form class="card" id="contact-form">
+   <form class="reveal card" id="contact-form">
     <label>Your name<input type="text" name="name" required autocomplete="name"></label>
     <label>Your email<input type="email" name="email" required autocomplete="email"></label>
     <label>Message<textarea name="message" required></textarea></label>
@@ -428,6 +489,29 @@ footer a{color:#dfe7f1}
  var f=document.getElementById('contact-form');
  f.addEventListener('submit',function(e){e.preventDefault();var n=f.name.value,m=f.email.value,t=f.message.value;
   window.location.href='mailto:qusay1201129@gmail.com?subject='+encodeURIComponent('Message from '+n)+'&body='+encodeURIComponent(t+'\n\n'+n+' ('+m+')');f.reset();});
+})();
+
+(function(){
+ var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ var els=[].slice.call(document.querySelectorAll('.reveal'));
+ // stagger siblings
+ els.forEach(function(el){var p=el.parentElement,sib=[].filter.call(p.children,function(c){return c.classList.contains('reveal')});var i=sib.indexOf(el);if(i>0)el.style.transitionDelay=Math.min(i*90,450)+'ms';});
+ var counted=false;
+ function count(){if(counted)return;counted=true;document.querySelectorAll('[data-count]').forEach(function(b){var end=parseFloat(b.dataset.count),dec=+b.dataset.dec,suf=b.dataset.suffix||'',t0=null,dur=1600;
+   if(reduce){return;}
+   function step(t){if(!t0)t0=t;var k=Math.min((t-t0)/dur,1),e=1-Math.pow(1-k,3);b.textContent=(end*e).toFixed(dec)+suf;if(k<1)requestAnimationFrame(step);}
+   b.textContent=(0).toFixed(dec)+suf;requestAnimationFrame(step);});}
+ if('IntersectionObserver' in window&&!reduce){
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');if(x.target.classList.contains('stat'))count();io.unobserve(x.target);}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(function(e){io.observe(e)});
+  document.querySelectorAll('.reveal-line').forEach(function(e){io.observe(e)});
+ }else{els.forEach(function(e){e.classList.add('in')});document.querySelectorAll('.reveal-line').forEach(function(e){e.classList.add('in')});}
+ var bar=document.querySelector('.progress'),por=document.querySelector('.portrait'),ticking=false;
+ function onFrame(){var h=document.documentElement,max=h.scrollHeight-h.clientHeight,y=h.scrollTop||document.body.scrollTop;
+  if(bar)bar.style.transform='scaleX('+(max>0?y/max:0)+')';
+  if(por&&!reduce&&y<900)por.style.translate='0 '+(y*0.12)+'px';
+  ticking=false;}
+ window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onFrame);}},{passive:true});onFrame();
 })();
 </script>
 </body>
